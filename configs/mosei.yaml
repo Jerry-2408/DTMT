@@ -1,0 +1,56 @@
+base:
+  project_name: DTMT
+  ckpt_root: ./ckpt
+  seed: 1
+  lr: 0.00005
+  weight_decay: 0.0001
+  batch_size: 64
+  n_epochs: 100
+  num_workers: 8
+  gpu_id: 0
+
+dataset:
+  datasetName: mosei
+  dataPath: /home/hwl/workplace/MOSEI/unaligned_50.pkl
+  train_mode: regression
+
+model:
+  a: 1.0
+  b: 0.75
+  c: 0.75
+  d: 0.25
+  bert_pretrained: /home/hwl/workplace/bert-base-uncased
+
+  # Projection Layer Parameters
+  l_input_dim: 768
+  a_input_dim: 74
+  v_input_dim: 35
+  l_proj_dst_dim: 256
+  a_proj_dst_dim: 256
+  v_proj_dst_dim: 256
+
+  # Transformer Parameters
+  token_len: 16
+  token_dim: 256
+  l_input_length: 50
+  a_input_length: 500
+  v_input_length: 500
+  proj_input_dim: 256
+  proj_depth: 1
+  proj_heads: 8
+  proj_mlp_dim: 256
+
+  # Text Encoder Parameters
+  l_enc_heads: 8
+  l_enc_mlp_dim: 256
+
+  # H Hyper Layer Parameters
+  AHL_depth: 3
+  ahl_heads: 8
+  ahl_dim_head: 32
+  ahl_droup: 0.
+
+  # Fusion Layer Parameters
+  fusion_heads: 8
+  fusion_mlp_dim: 256
+  fusion_layer_depth: 4
