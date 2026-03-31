@@ -3,8 +3,8 @@
 PyTorch implementation of **DTMT** from the paper:
 
 > **Dynamic Text-guided Multi-task Transformer for Multi-modal Sentiment Analysis**  
-> Weile Huang 
-> ACM Multimedia Asia 2025
+> Author: Weile Huang 
+> Conference: ACM Multimedia Asia 2025
 
 This repository implements a text-guided multimodal sentiment analysis framework that learns cleaner unimodal representations and dynamically adjusts the contribution of visual and audio modalities during fusion.
 
